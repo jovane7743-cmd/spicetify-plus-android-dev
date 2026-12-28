@@ -15,14 +15,14 @@ group = "app.template"
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
-        license = "GPLv3"
-    }
+    name = "Spicetify Plus"
+    description = "Android interface customization patches"
+    source = "https://github.com/jovane7743-cmd/spicetify-plus-android-dev"
+    author = "jovane7743-cmd"
+    contact = "GitHub"
+    website = "https://github.com/jovane7743-cmd/spicetify-plus-android-dev"
+    license = "GPLv3"
+}
 }
 
 // Separate configuration so gson is available at runtime for the
